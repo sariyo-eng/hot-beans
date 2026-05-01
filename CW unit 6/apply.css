@@ -1,0 +1,155 @@
+  html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.apply-section {
+    flex: 1;
+} 
+
+
+
+
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+    background-color: #1f2a44;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+ .logo span{
+    color: rgb(255, 255, 255);
+}
+
+ .navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+ .navbar li {
+    margin-right: 20px;
+}
+
+ .navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+.apply-section {
+  flex: 1;
+} 
+  
+  h1 {
+    margin-bottom: 30px;
+  }
+  
+  /* Container for cards */
+  .container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+
+
+
+  .apply-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #1f2a44;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+  }
+  
+  .apply-btn:hover {
+    background-color: #374151;
+  }
+
+/* Card style */
+.card {
+    background: white;
+    padding: 20px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+  }
+  
+
+  
+  /* Job level text */
+  .level {
+    color: rgb(1, 150, 187);
+    font-weight: bold;
+  }
+  
+  /* Button style */
+  button {
+    margin-top: 15px;
+    padding: 10px 15px;
+    border: none;
+    background-color: #1f2a44;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #374151;
+  }
+
+  .hero{
+    background-image: url('coding 1unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+
+
+
+
+
+
+
+/* Footer */
+ footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+  }
+
+
+
+
+  
